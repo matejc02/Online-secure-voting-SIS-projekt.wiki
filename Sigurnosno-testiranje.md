@@ -121,8 +121,8 @@ OWASP kao primarne obrane navodi:
 
 ### XSS
 
-- **Testirano na:** `<navedi stranicu / endpoint / polje>`
-- **Payload:** `<navedi payload koji si koristio>`
+- **Testirano na:** `<login polje>`
+- **Payload:** `umetanje javaScipta`
 - **Rezultat:** `<nije ranjivo / ranjivo / djelomično>`
 - **Objašnjenje:**  
   `<nije prošlo zbog sanitizacija>`
